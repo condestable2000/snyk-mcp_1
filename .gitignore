@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+.eggs/
+*.egg
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# Archivos de configuración de editores
+.vscode/
+.idea/
+*.swp
+
+# Archivos de logs y temporales
+*.log
+*.tmp
+*.bak
+
+# Archivos de Snyk
+.snyk
+.snyk_*
+
+# Archivos de test y cobertura
+htmlcov/
+.coverage
+.tox/
+
+# Otros
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
